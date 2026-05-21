@@ -1,5 +1,5 @@
 # CRM System (Simplified CRM System)
-
+[Русский](README.ru.md) | [English](README.md)
 ## Project Description
 
 A CRM system for managing sellers and their transactions. The project is implemented using **Java 25** with **Spring Boot 4**. It provides a REST API for performing CRUD operations and analytical queries.
